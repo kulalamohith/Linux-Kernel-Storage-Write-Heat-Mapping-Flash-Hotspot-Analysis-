@@ -1,0 +1,14 @@
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+.*.cmd
+.tmp_versions/
+tools/heatctl
+tools/heatctl-arm64
+*.png
+*.csv
+*.img
